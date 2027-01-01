@@ -4,3 +4,5 @@ set -euo pipefail
 echo "Building notifier..."
 sleep 5
 echo "Built notifier"
+
+# change 2

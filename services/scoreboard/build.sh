@@ -4,3 +4,5 @@ set -euo pipefail
 echo "Building scoreboard..."
 sleep 5
 echo "Built scoreboard"
+
+# change 2
